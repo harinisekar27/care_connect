@@ -1,0 +1,9 @@
+{
+  "name": "care-connect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local CARE CONNECT reporting and case coordination demo",
+  "scripts": {
+    "start": "node backend/server.js"
+  }
+}
